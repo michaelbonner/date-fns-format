@@ -22,6 +22,10 @@
 	}
 }
 
+:root {
+	color-scheme: light dark;
+}
+
 body {
 	background: #f7f5ef;
 	color: #1c2528;
@@ -31,4 +35,16 @@ body {
 ::selection {
 	background: #b7ead8;
 	color: #102f2b;
+}
+
+@media (prefers-color-scheme: dark) {
+	body {
+		background: #0d1312;
+		color: #f3f4f6;
+	}
+
+	::selection {
+		background: #065f46;
+		color: #ecfdf5;
+	}
 }
